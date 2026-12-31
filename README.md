@@ -21,7 +21,7 @@ Nachbarn der ersten verbunden ist, bis eine übrig ist („zerlegbar“). Heraus
 * Der Jäger wählt seine Station, **dann** der Flüchtige seine. Je Runde zieht erst der Jäger, dann der Flüchtige, jeder höchstens eine Strecke. Der Flüchtige ist gefangen, wenn der Jäger auf seine Station zieht.
 * **Rückwärtsrechnung:** Eine Stellung ist (Station des Jägers, Station des Flüchtigen), der Jäger ist am Zug. Schritt 0 sind die Stellungen auf derselben Station. Jeder weitere Schritt macht die
   Stellungen fertig, in denen der Jäger sofort fängt oder so ziehen kann, dass dem Flüchtigen nur fertige Stellungen bleiben. Die Nummer des Schritts ist die Zahl der Runden bis zum Fang, wenn beide bestmöglich spielen.
-* **Abbauregel:** Eine Station darf weg, wenn eine ihrer Nachbarstationen mit allen übrigen Nachbarn von ihr verbunden ist.
+* **Abbauregel:** Eine Station darf weg, wenn ein Nachbar von ihr mit all ihren anderen Nachbarn verbunden ist.
 * Gleichungen, Satz und Belege stehen im 📐-Expander der App.
 
 ## Methodik

@@ -155,8 +155,8 @@ def verdict_abbau(w: Netzwerte, k: int) -> tuple[str, str]:
         return "info", f"Nach Schritt {k} sind {uebrig} von {w.stationen} Stationen übrig. Es geht noch weiter."
     if w.abbau.zerlegbar:
         return "success", (f"**Bis auf eine Station abgebaut** (Station {w.abbau.rest[0]}). Das Netz ist zerlegbar, also reicht ein Jäger.")
-    return "warning", (f"**Hier bleibt der Abbau hängen.** Übrig sind die Stationen {stationen_text(w.abbau.rest)}; keine davon hat eine Nachbarstation, "
-                       "die mit allen ihren übrigen Nachbarn verbunden ist. Das Netz ist nicht zerlegbar, also reicht ein Jäger nicht.")
+    return "warning", (f"**Hier bleibt der Abbau hängen.** Übrig sind die Stationen {stationen_text(w.abbau.rest)}; keine davon hat einen Nachbarn, "
+                       "der mit all ihren anderen Nachbarn verbunden ist.Das Netz ist nicht zerlegbar, also reicht ein Jäger nicht.")
 
 
 # --- Kernfrage -----------------------------------------------------------------------------------------------------------------------------

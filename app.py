@@ -52,7 +52,7 @@ with st.expander("So funktioniert das Abbauen und das Rückwärtsrechnen", expan
         """
 1. **Spiel:** Erst wählt der Jäger seine Station, dann der Flüchtige seine. Je Runde zieht erst der Jäger, dann der Flüchtige, jeder höchstens eine Strecke. Stehenbleiben ist erlaubt.
    Gefangen ist der Flüchtige, wenn der Jäger auf seine Station zieht.
-2. **Abbauen:** Eine Station darf weg, wenn es eine Nachbarstation gibt, die selbst mit allen übrigen Nachbarn von ihr verbunden ist. Bleibt am Ende eine einzige Station übrig, heißt das Netz
+2. **Abbauen:** Eine Station darf weg, wenn ein Nachbar von ihr mit all ihren anderen Nachbarn verbunden ist. Bleibt am Ende eine einzige Station übrig, heißt das Netz
    *zerlegbar*. Ein Jäger kann den Fang genau dann erzwingen, wenn das Netz zerlegbar ist.
 3. **Rückwärtsrechnen:** Eine Stellung ist „Jäger auf Station x, Flüchtiger auf Station y, der Jäger ist am Zug“. Schritt 0 sind die Stellungen mit x = y: gefangen. Schritt 1 macht jede
    Stellung fertig, in der der Jäger sofort fängt oder so ziehen kann, dass der Flüchtige danach nur noch in Stellungen ausweichen kann, die fertig sind. So geht es weiter, bis ein Schritt
