@@ -58,6 +58,7 @@ def test_dismantling_text_and_verdict():
 def test_dismantling_gets_stuck_on_the_house_and_on_the_example_plan():
     art, text = ev.verdict_abbau(ev.netzwerte(C.NETZ_HAUS), 1)
     assert art == "warning" and "Stationen 0, 1, 2, 3;" in text
+    assert "verbunden ist. Das Netz ist nicht zerlegbar" in text
     w = ev.netzwerte(C.NETZ_PLAN)
     art, text = ev.verdict_abbau(w, 6)
     assert art == "warning" and "0, 1, 2, 4, 5, 6" in text

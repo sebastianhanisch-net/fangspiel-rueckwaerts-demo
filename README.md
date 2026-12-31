@@ -17,7 +17,7 @@ Nachbarn der ersten verbunden ist, bis eine übrig ist („zerlegbar“). Heraus
 
 ## Modell
 
-* Stationen und Strecken (ein Netz). Vier Netze mit Bild (Dreiecksgitter, Beispielplan, Haus, Haus mit Querstrebe), drei weitere nur in der Tabelle (Gitter, Rad, Ring).
+* Stationen und Strecken (ein Netz). Vier Netze mit Bild (Dreiecksgitter, Beispielplan, Haus, Haus mit Querstrebe), drei weitere nur in der Tabelle (Gitter, Rad, Ring). Der Beispielplan ist ein erzeugter Stadtplan (Raster 3 × 4, Zufalls-Seed 37).
 * Der Jäger wählt seine Station, **dann** der Flüchtige seine. Je Runde zieht erst der Jäger, dann der Flüchtige, jeder höchstens eine Strecke. Der Flüchtige ist gefangen, wenn der Jäger auf seine Station zieht.
 * **Rückwärtsrechnung:** Eine Stellung ist (Station des Jägers, Station des Flüchtigen), der Jäger ist am Zug. Schritt 0 sind die Stellungen auf derselben Station. Jeder weitere Schritt macht die
   Stellungen fertig, in denen der Jäger sofort fängt oder so ziehen kann, dass dem Flüchtigen nur fertige Stellungen bleiben. Die Nummer des Schritts ist die Zahl der Runden bis zum Fang, wenn beide bestmöglich spielen.
